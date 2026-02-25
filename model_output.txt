@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/Users/rayan/riyadh-weather-prediction-1/model.py", line 7, in <module>
+    from sklearn.ensemble import RandomForestRegressor
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/ensemble/__init__.py", line 6, in <module>
+    from ._bagging import BaggingClassifier, BaggingRegressor
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/ensemble/_bagging.py", line 16, in <module>
+    from ..metrics import accuracy_score, r2_score
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/metrics/__init__.py", line 6, in <module>
+    from . import cluster
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/metrics/cluster/__init__.py", line 28, in <module>
+    from ._unsupervised import (
+    ...<4 lines>...
+    )
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/metrics/cluster/_unsupervised.py", line 20, in <module>
+    from ..pairwise import _VALID_METRICS, pairwise_distances, pairwise_distances_chunked
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/metrics/pairwise.py", line 46, in <module>
+    from ._pairwise_distances_reduction import ArgKmin
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/metrics/_pairwise_distances_reduction/__init__.py", line 94, in <module>
+    from ._dispatcher import (
+    ...<6 lines>...
+    )
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py", line 11, in <module>
+    from .._dist_metrics import (
+    ...<3 lines>...
+    )
+  File "<frozen importlib._bootstrap>", line 645, in parent
+KeyboardInterrupt
